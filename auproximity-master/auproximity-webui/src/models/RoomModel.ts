@@ -1,0 +1,29 @@
+import { GameMap } from "@skeldjs/constant";
+
+export interface HostOptions {
+	falloff: number;
+	falloffVision: boolean;
+	colliders: boolean;
+	paSystems: boolean;
+	commsSabotage: boolean;
+	meetingsCommsSabotage: boolean;
+}
+
+export interface GameSettings {
+	crewmateVision: number;
+	map: GameMap;
+}
+
+export interface ClientOptions {
+	omniscientGhosts: boolean;
+}
+
+export enum GameState {
+	Lobby,
+	Game,
+	Meeting,
+}
+
+export enum GameFlag {
+	CommsSabotaged = "COMMS_SABOTAGED",
+}
